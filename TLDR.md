@@ -1,21 +1,21 @@
 Welcome to the home-assistant-dark-light-theme wiki !
 
-# TLDR
 
-## How to use dark theme card
+
+# How to use dark theme card
 `Theme: piregwan-dark`
 
 ![311210391-5e753fad-43ba-4f17-9c52-ce8ac6e43185](https://github.com/Krakoukas73/home-assistant-dark-light-theme/assets/54374596/5f9c6b11-0859-43ea-b89a-46116032dd88)
 
-## How to use light theme card
+# How to use light theme card
 `Theme: piregwan-light`
 
 ![311210502-2fec465a-5622-470b-b730-8564f7ad7637](https://github.com/Krakoukas73/home-assistant-dark-light-theme/assets/54374596/62ba0f6c-36d3-4c2a-8fc5-65e0ede5bcb5)
 
-## How to use transparent card
+# How to use transparent card
 `Theme: transparent`
 
-## How to use title card
+# How to use title card
 
 Use `type: markdown` card
 
