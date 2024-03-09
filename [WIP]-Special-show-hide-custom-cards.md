@@ -2,4 +2,5 @@
 
 ![image](https://github.com/Krakoukas73/home-assistant-dark-light-theme/assets/54374596/028de8bf-1ed2-4fa0-a387-41ac77b4f910)
 
-![image](https://github.com/Krakoukas73/home-assistant-dark-light-theme/assets/54374596/55432458-450e-459f-80b2-f8600324742d)
+![image](https://github.com/Krakoukas73/home-assistant-dark-light-theme/assets/54374596/1f1ab6bb-2a42-456a-9cbe-0544afa5034d)
+
